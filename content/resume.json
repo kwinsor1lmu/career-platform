@@ -2,61 +2,116 @@
   "profile": {
     "id": "profile",
     "name": "Kenneth Winsor",
-    "headline": "Business Administration Student at Loyola Marymount University | Events, Operations & Guest Experience",
-    "summary": "Business Administration student at Loyola Marymount University with hands-on experience behind the scenes of university special events. As personal assistant to LMU's Special Events Coordinator, I supported event planning, day-of operations, and guest services. I bring strong organization, administrative skills, and fluent Spanish to teams that value reliable execution and a great guest experience.",
+    "headline": "Information Systems & Business Analytics Student at Loyola Marymount University | SQL, Python, Cloud & Event Operations",
+    "summary": "Information Systems & Business Analytics student at Loyola Marymount University (minor in Business Law, expected May 2027). I design relational databases, write SQL and Python, and built and deployed this database-backed resume site myself. As Assistant to the Events Coordinator for LMU's College of Business, I help plan and run 30+ events a year, so I'm used to coordinating people, schedules, and details that change in real time.",
     "visibility": "published"
   },
   "experience": [
     {
-      "id": "lmu-event-staff",
-      "employer": "Loyola Marymount University",
-      "title": "Event Staff — Assistant to the Special Events Coordinator",
-      "start_date": "2023-09",
-      "end_date": "2024-05",
-      "summary": "Served as personal assistant to the Special Events Coordinator at Loyola Marymount University in Los Angeles, supporting the planning and day-of execution of campus events, coordinating administrative tasks, and assisting guests.",
+      "id": "lmu-events-assistant",
+      "employer": "College of Business, Loyola Marymount University",
+      "title": "Assistant to the Events Coordinator & Event Staff",
+      "start_date": "2026-01",
+      "summary": "Support planning and execution of 30+ College of Business events, including conferences, career fairs, and student programs with up to 300+ attendees. Manage event scheduling, logistics, and communications, coordinating with vendors and a team of 10–15 event staff. Run on-site operations and guest services, adjusting to schedule and setup changes in real time, and support daily office operations, including calendar management, records organization, and administrative tasks.",
       "order": 1,
+      "visibility": "published"
+    },
+    {
+      "id": "red-robin-host",
+      "employer": "Red Robin, Lake Forest, CA",
+      "title": "Host",
+      "start_date": "2025-07",
+      "end_date": "2026-05",
+      "summary": "Greeted and seated guests, managed reservations and waitlists, and coordinated table flow with serving staff in a high-volume restaurant.",
+      "order": 2,
+      "visibility": "published"
+    },
+    {
+      "id": "lmu-event-staff",
+      "employer": "College of Business, Loyola Marymount University",
+      "title": "Assistant to the Events Coordinator & Event Staff",
+      "start_date": "2023-08",
+      "end_date": "2024-05",
+      "summary": "First term in the same role: supported event planning, day-of operations, guest services, and administrative work for College of Business events.",
+      "order": 3,
       "visibility": "published"
     }
   ],
   "education": [
     {
       "id": "lmu-business-administration",
-      "institution": "Loyola Marymount University",
-      "degree": "Business Administration (Undergraduate)",
+      "institution": "Loyola Marymount University, Los Angeles, CA",
+      "degree": "B.S. in Information Systems & Business Analytics; Minor in Business Law",
       "start_date": "2023-08",
-      "summary": "Undergraduate studies in LMU's College of Business Administration, Los Angeles, CA.",
+      "end_date": "2027-05",
+      "summary": "Expected May 2027. GPA 3.4/4.0, Dean's List. Relevant coursework: Database Management, Operations & Supply Chain Management, Network & Cloud Computing, Business Information Technology.",
       "order": 1,
       "visibility": "published"
     }
   ],
   "skills": [
-    { "id": "event-planning", "name": "Event Planning", "order": 1, "visibility": "published" },
-    { "id": "events-management", "name": "Events Management", "order": 2, "visibility": "published" },
-    { "id": "guest-services", "name": "Guest Services", "order": 3, "visibility": "published" },
-    { "id": "office-management", "name": "Office Management", "order": 4, "visibility": "published" },
-    { "id": "administrative-support", "name": "Administrative Support", "order": 5, "visibility": "published" },
-    { "id": "executive-assistance", "name": "Executive & Personal Assistance", "order": 6, "visibility": "published" },
-    { "id": "marketing", "name": "Marketing", "order": 7, "visibility": "published" },
-    { "id": "spanish", "name": "Spanish", "level": "Fluent", "order": 8, "visibility": "published" }
+    { "id": "sql", "name": "SQL", "order": 1, "visibility": "published" },
+    { "id": "microsoft-access", "name": "Microsoft Access (relational database design)", "order": 2, "visibility": "published" },
+    { "id": "python", "name": "Python", "order": 3, "visibility": "published" },
+    { "id": "excel", "name": "Microsoft Excel (PivotTables, VLOOKUP)", "order": 4, "visibility": "published" },
+    { "id": "tableau", "name": "Tableau", "level": "Familiar", "order": 5, "visibility": "published" },
+    { "id": "power-bi", "name": "Power BI", "level": "Familiar", "order": 6, "visibility": "published" },
+    { "id": "sap", "name": "SAP", "level": "Familiar", "order": 7, "visibility": "published" },
+    { "id": "business-analysis", "name": "Business Analysis", "order": 8, "visibility": "published" },
+    { "id": "project-management", "name": "Project Management", "order": 9, "visibility": "published" },
+    { "id": "event-operations", "name": "Event Operations", "order": 10, "visibility": "published" },
+    { "id": "stakeholder-communication", "name": "Stakeholder Communication", "order": 11, "visibility": "published" },
+    { "id": "teamwork", "name": "Teamwork", "order": 12, "visibility": "published" }
   ],
   "certifications": [],
   "contact_links": [
     {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kennethwinsor",
+      "order": 1,
+      "visibility": "published"
+    },
+    {
       "id": "github",
       "label": "GitHub",
-      "url": "https://github.com/kwinsor1",
-      "order": 1,
+      "url": "https://github.com/kwinsor1lmu",
+      "order": 2,
       "visibility": "published"
     }
   ],
   "projects": [
     {
       "id": "kenwinsor-xyz",
-      "name": "kenwinsor.xyz — this resume site",
-      "status": "In progress",
-      "summary": "A work-in-progress personal site built for my cloud course. A FastAPI app reads this resume from PostgreSQL on every request. I first deployed it on an Azure Linux VM behind Nginx, then migrated it to Railway, with my own domain on Cloudflare DNS, email through Zoho Mail, and Google Analytics.",
+      "name": "Career Website, kenwinsor.xyz",
+      "status": "Python · FastAPI · PostgreSQL",
+      "summary": "Built and deployed this database-backed FastAPI resume site, migrating it from an Azure VM to Railway and then to AWS (EC2 and RDS PostgreSQL). Configured Cloudflare DNS, HTTPS, GA4 analytics, and Zoho email (SPF, DKIM, DMARC) for a custom domain. Wrote 59 automated tests and diagnosed live DNS and TLS certificate outages, documenting each fix.",
       "url": "https://github.com/kwinsor1lmu/career-platform",
       "order": 1,
+      "visibility": "published"
+    },
+    {
+      "id": "audiosphere-sales-analysis",
+      "name": "AudioSphere Sales Analysis",
+      "status": "MySQL · Database Management, LMU",
+      "summary": "Wrote 50+ queries on a 12-table music retailer database using joins, subqueries, CTEs, and window functions.",
+      "order": 2,
+      "visibility": "published"
+    },
+    {
+      "id": "consulting-firm-employee-database",
+      "name": "Consulting Firm Employee Database",
+      "status": "Microsoft Access · Database Management, LMU",
+      "summary": "Designed a 7-table employee database with a supertype/subtype structure and enforced referential integrity. Modeled billable hours in a bridge table keyed on employee, project, and date, and built 7 forms with linked subforms.",
+      "order": 3,
+      "visibility": "published"
+    },
+    {
+      "id": "business-leaders-interview-series",
+      "name": "Business Leaders Interview Series",
+      "status": "Producer & Interviewer · Independent project, Jan 2024 – Jun 2025",
+      "summary": "Planned, filmed, and edited one-on-one interviews with 3 senior leaders: Paul S. Viviano (CEO, Children's Hospital Los Angeles), Armando Paz, JD, PhD (attorney and professor), and Maurice Kogan (international trade consultant; author, Roadmap to Export Success). Researched each guest, wrote the interview questions on leadership, healthcare, law, and international trade, and managed the project from scheduling through post-production.",
+      "order": 4,
       "visibility": "published"
     }
   ]
